@@ -1,2 +1,2 @@
 Image
-![](file:///C:/Users/steve/Downloads/test%20(1).png)
+![](https://github.com/rliang6/Senior-Design/blob/master/test%20(1).png)
