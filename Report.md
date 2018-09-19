@@ -1,1 +1,1 @@
-Welcome to the Senior-Design wiki!
+![](http://prntscr.com/kwc3t6)
