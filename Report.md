@@ -21,9 +21,9 @@ After a video file is recorded by the pi, the user then runs analyzer.py. Throug
 Figure 1: Frame of Video After Filter Processing
 ![](https://github.com/rliang6/Senior-Design/blob/master/test%20(1).png)
 
-Next the sum of the pixel values for each frame of the video is taken and used to find a correlation between the amount of edges on the screen and number of cars. As seen in the figure above, there are 3 cars and they produce more "white" pixels increasing the value. 
+Next the sum of the pixel values for each frame of the video is taken and used to find a correlation between the amount of edges on the screen and number of cars. As seen in the figure above, there are 3 cars and they produce more "white" pixels increasing the value. The values increase since the background edges do not change much as they are static objects. 
 
-The code prompts the user to enter the maximum and minimum amount of cars on the screen in the entire video to determine the correlation between the sum of pixels and the number of cars. It then uses this correlation to approximate the number of cars in each frame. A graph of the results is included below. 
+The code prompts the user to enter the maximum and minimum amount of cars on the screen in the entire video to determine the correlation between the sum of pixels and the number of cars. A linear relationship was used as we assumed that the background edges vary by very small amounts in each frame, and so the only contributing factor to the changes in the sum of pixels is the changing number of cars. It then uses this correlation to approximate the number of cars in each frame. A graph of the results is included below. 
 
 ![](https://github.com/rliang6/Senior-Design/blob/master/plotofcarsovertime.png)
 
