@@ -12,7 +12,7 @@ There is also a slight problem with the previously mentioned methods where there
 
 Choice of Libraries:
 
-There were multiple major libraries used for this assignment which included imageio and numpy as the main ones. Firstly, the reason for choosing numpy was because it could perform faster operations than doing for loops for each data structure which is much more efficiently. To add on the imageio library is designed for reading and writing to image files which is also much more efficient then finding a way to do it via other more tedious methods. Basically, if one wants to code efficiently without having to waste time on redundant code there are libraries with functions to help with that. It's a matter of doing research to see whether certain libraries exist to take care of tedious tasks that can be done easily with a function.
+There were multiple major libraries used for this assignment which included imageio and numpy as the main ones. Firstly, the reason for choosing numpy was because it could perform faster operations than doing for loops for each data structure which is much more efficiently. To add on the imageio library is designed for reading and writing to image files which is also much more efficient then finding a way to do it via other more tedious methods. Lastly the scipy library was used for its Gaussian filter, which we used to process the video frames. Basically, if one wants to code efficiently without having to waste time on redundant code there are libraries with functions to help with that. It's a matter of doing research to see whether certain libraries exist to take care of tedious tasks that can be done easily with a function.
 
 Summary of Algorithm:
 
