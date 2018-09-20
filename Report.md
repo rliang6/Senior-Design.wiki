@@ -30,3 +30,5 @@ The code prompts the user to enter the maximum and minimum amount of cars on the
 Sources:
 
 The code for plotting the excel document was done with guidance by python documentation found on Google and Stack Overflow. The video recording code was also done with help from the raspberry pi website.
+
+https://imageio.readthedocs.io/en/stable/examples.html was used to understand the imageio library, and provided code for converting the video to gray scale. 
