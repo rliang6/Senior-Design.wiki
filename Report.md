@@ -26,6 +26,7 @@ Next the sum of the pixel values for each frame of the video is taken and used t
 The code prompts the user to enter the maximum and minimum amount of cars on the screen in the entire video to determine the correlation between the sum of pixels and the number of cars. A linear relationship was used as we assumed that the background edges vary by very small amounts in each frame, and so the only contributing factor to the changes in the sum of pixels is the changing number of cars. It then uses this correlation to approximate the number of cars in each frame. A graph of the results is included below. 
 
 ![](https://github.com/rliang6/Senior-Design/blob/master/plotofcarsovertime.png)
+The video analyzed for this plot is included in this repository, and the number of cars visible in the video and estimated by the code did not vary much. 
 
 Sources:
 
