@@ -15,6 +15,7 @@ Choice of Libraries:
 There were multiple major libraries used for this assignment which included imageio and numpy as the main ones. Firstly, the reason for choosing numpy was because it could perform faster operations than doing for loops for each data structure which is much more efficiently. To add on the imageio library is designed for reading and writing to image files which is also much more efficient then finding a way to do it via other more tedious methods. Basically, if one wants to code efficiently without having to waste time on redundant code there are libraries with functions to help with that. It's a matter of doing research to see whether certain libraries exist to take care of tedious tasks that can be done easily with a function.
 
 Summary of Algorithm:
+
 After a video file is recorded by the pi, the user then runs analyzer.py. Through analyzer.pi the video is first converted into gray scale by calling convert2gray.py. Once the file is converted to gray scale the video is processed with a Gaussian low pass filter. By doing so, we can detect the edges of the objects in the image. One frame of the video after it had been processed is shown below in Figure 1. 
 
 Figure 1: Frame of Video After Filter Processing
