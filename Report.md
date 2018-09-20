@@ -26,3 +26,7 @@ Next the sum of the pixel values for each frame of the video is taken and used t
 The code prompts the user to enter the maximum and minimum amount of cars on the screen in the entire video to determine the correlation between the sum of pixels and the number of cars. It then uses this correlation to approximate the number of cars in each frame. A graph of the results is included below. 
 
 ![](https://github.com/rliang6/Senior-Design/blob/master/plotofcarsovertime.png)
+
+Sources:
+
+The code for plotting the excel document was done with guidance by python documentation found on Google and Stack Overflow. The video recording code was also done with help from the raspberry pi website.
